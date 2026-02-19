@@ -1,0 +1,44 @@
+Data-source
+
+
+-------------------------
+I. Benchmark datasets.
+
+1. Iris
+Link: https://archive.ics.uci.edu/dataset/53/iris
+
+2. Ecoli
+Link: https://archive.ics.uci.edu/dataset/39/ecoli
+
+3. Glass
+Link: https://archive.ics.uci.edu/dataset/42/glass+identification
+
+4. Haberman
+Link: https://archive.ics.uci.edu/dataset/43/haberman+s+survival
+
+5. Immunotherapy
+Link: https://archive.ics.uci.edu/dataset/428/immunotherapy+dataset
+
+6. CTG
+Link: https://archive.ics.uci.edu/dataset/193/cardiotocography
+
+7. Abalone
+Link: https://archive.ics.uci.edu/dataset/1/abalone
+
+
+-------------------------
+II. Credit data
+1. CCC
+The dataset is not permitted to share.
+
+2. GCD
+Link: https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data
+
+3. JAP
+Link: https://archive.ics.uci.edu/dataset/28/japanese+credit+screening
+
+4. AUS
+Link: https://archive.ics.uci.edu/dataset/143/statlog+australian+credit+approval
+
+5. credit small
+Link: https://www.kaggle.com/datasets/sujithmandala/credit-score-classification-dataset
